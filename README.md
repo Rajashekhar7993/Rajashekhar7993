@@ -4,23 +4,28 @@
 
 📍 Hyderabad, Telangana, India
 
-Detail-oriented QA Engineer skilled in manual and API testing, with a foundation in test automation using Java, Selenium WebDriver, and TestNG. I write clear test cases, log high-quality defect reports, and help teams ship reliable software.
+I am a 2026 B.Tech Computer Science and Engineering graduate focused on software quality assurance. My hands-on projects cover UI login automation with Selenium and API testing with Postman and Newman. I practise writing test cases, validating expected results, and documenting defects clearly.
 
-## 🛠️ QA Skills
+## QA Skills
 
-- **Manual Testing:** Test case design, test plans, regression, smoke & sanity, defect lifecycle, Agile/Scrum
-- **Automation:** Java, Selenium WebDriver, TestNG, Page Object Model, Maven
-- **API Testing:** Postman, REST API validation, JSON, status codes
-- **Database:** SQL for backend validation and test data verification
-- **Tools:** Git, GitHub, Jira, Eclipse/IntelliJ
+- **Manual Testing:** Functional, smoke, regression, retesting, test-case design, defect reporting
+- **UI Automation:** Java, Selenium WebDriver, TestNG, Maven, Page Object Model
+- **API Testing:** Postman, REST APIs, HTTP methods, JSON validation, status codes, Newman
+- **Database:** SQL, MySQL
+- **Tools:** Git, GitHub, Jira, Eclipse
 
-## 📂 Featured Projects
+## Featured Projects
 
-- [ecommerce-automation](https://github.com/Rajashekhar7993/ecommerce-automation) — Test automation project for an e-commerce web application
-- [hotel-booking-api-testing](https://github.com/Rajashekhar7993/hotel-booking-api-testing) — API testing project for a hotel booking application using Postman
-- [rajashekhar-portfolio](https://github.com/Rajashekhar7993/rajashekhar-portfolio) — My personal portfolio website
+- [E-Commerce UI Test Automation](https://github.com/Rajashekhar7993/ecommerce-automation) — Java, Selenium WebDriver, TestNG and Maven; currently documented login scenarios for SauceDemo.
+- [Hotel Booking API Testing](https://github.com/Rajashekhar7993/hotel-booking-api-testing) — Postman collection with JavaScript assertions, Newman execution report and documented API observations.
+- [QA Portfolio Website](https://github.com/Rajashekhar7993/rajashekhar-portfolio) — Personal portfolio presenting QA skills, education and projects.
 
-## 📫 Connect With Me
+## Education
 
-- 🌐 Portfolio: https://rajashekhar-portfolio.rajvarimadla.chatgpt.site
-- 💼 GitHub: [@Rajashekhar7993](https://github.com/Rajashekhar7993)
+B.Tech, Computer Science and Engineering · 2022–2026  
+CGPA: 7.43
+
+## Connect
+
+- **Portfolio:** [View my QA portfolio](https://rajashekhar-portfolio.rajvarimadla.chatgpt.site)
+- **GitHub:** [@Rajashekhar7993](https://github.com/Rajashekhar7993)
